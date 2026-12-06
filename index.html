@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fine-Tune Your Own LLM · Workshop</title>
+<style>
+  :root { --navy:#0B1640; --navy2:#16245E; --blue:#0445FF; --mid:#5B7CFF; --cyan:#8DF1FF; --pink:#F2CEFF; --light:#E8ECF8; --muted:#9AA8D6; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background: var(--navy); color: var(--light); line-height:1.5; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 64px; }
+  .eyebrow { color: var(--cyan); font-size: 13px; font-weight:600; letter-spacing:.14em; text-transform: uppercase; }
+  h1 { font-size: clamp(34px, 7vw, 52px); line-height:1.05; margin: 12px 0 12px; letter-spacing:-.02em;
+        background: linear-gradient(90deg, var(--cyan), var(--pink) 45%, var(--mid)); -webkit-background-clip:text; background-clip:text; color: transparent; }
+  .sub { color: var(--muted); font-size: 18px; margin: 0 0 36px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 40px; }
+  a.card { display:block; text-decoration:none; color: var(--light); background: var(--navy2); border: 1px solid #26357a; border-radius: 16px; padding: 20px; transition: border-color .15s, transform .15s; }
+  a.card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  a.card.primary { background: linear-gradient(135deg, var(--blue), var(--mid)); border-color: transparent; }
+  .card b { display:block; font-size: 18px; margin-bottom: 4px; }
+  .card span { color: var(--muted); font-size: 14px; }
+  .card.primary span { color: #DCE4FF; }
+  h2 { font-size: 20px; margin: 0 0 12px; }
+  ol { padding-left: 22px; margin: 0 0 36px; }
+  li { margin-bottom: 8px; }
+  code { font-family: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; font-size: 14px; background: var(--navy2); padding: 2px 6px; border-radius: 6px; color: var(--cyan); }
+  footer { color: var(--muted); font-size: 14px; border-top: 1px solid #26357a; padding-top: 20px; }
+  footer a { color: var(--cyan); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Workshop · 30 minutes</div>
+  <h1>Fine-Tuning LLMs with QLoRA</h1>
+  <p class="sub">Train Llama 3.2 1B on your own data with Unsloth, on a free Colab GPU.</p>
+
+  <div class="grid">
+    <a class="card primary" href="https://colab.research.google.com/github/nswgsafety/finetune-workshop/blob/main/workshop.ipynb" target="_blank" rel="noopener"><b>Open in Colab →</b><span>The notebook from the demo</span></a>
+    <a class="card" href="pirate.jsonl" download><b>Dataset</b><span>pirate.jsonl · 100 examples</span></a>
+    <a class="card" href="slides.pdf" target="_blank" rel="noopener"><b>Slides</b><span>PDF of today’s deck</span></a>
+    <a class="card" href="https://unsloth.ai/docs/get-started/unsloth-notebooks" target="_blank" rel="noopener"><b>More notebooks</b><span>Unsloth’s full collection</span></a>
+  </div>
+
+  <h2>Run it yourself</h2>
+  <ol>
+    <li>Click <b>Open in Colab</b> and sign in with a Google account.</li>
+    <li><b>Runtime → Change runtime type → T4 GPU → Save.</b></li>
+    <li><b>Runtime → Run all.</b> The install takes a few minutes; training takes a few more.</li>
+    <li>Compare the answers before and after training at the bottom.</li>
+    <li>To train your own behavior, replace the dataset with your own <code>.jsonl</code> file in the same format.</li>
+  </ol>
+
+  <footer>Ian Andujar · <a href="https://ianandujar.com">ianandujar.com</a></footer>
+</div>
+</body>
+</html>
